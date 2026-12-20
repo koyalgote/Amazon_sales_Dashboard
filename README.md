@@ -1,4 +1,4 @@
-# Amazon_sales_Dashboard
+# Amazon_Sales_Dashboard
 # Sales Data Analysis Dashboard
 
 Beginner-level internship mini project based on the uploaded workbook `Amazon 2_Raw.xlsx`. The workbook's worksheet is named **Walmart**, so this project accurately describes the data as Walmart sales records.
